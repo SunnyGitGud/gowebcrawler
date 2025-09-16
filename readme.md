@@ -22,6 +22,6 @@ It fetches pages from a given base URL, extracts metadata (H1 tags, first paragr
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/your-repo.git
+git clone https://github.com/sunnygitgud/gowebcrawler
 cd your-repo
 
