@@ -4,15 +4,16 @@ import (
 	"log"
 	"net/url"
 	"strings"
+
 	"github.com/PuerkitoBio/goquery"
 )
 
-func normalizeURL( rawURL string) string {
+func normalizeURL( rawURL string) (string, error) {
 	parsedURL, err := url.Parse(rawURL)	
 	if err != nil {
-		return  rawURL
+		return  rawURL, err
 	}
-	return  parsedURL.Host + parsedURL.Path
+	return  parsedURL.Host + parsedURL.Path, err
 }
 
 func getH1fromHTML(html string) string {
